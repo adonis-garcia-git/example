@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio — projects, school work, internships, and volunteer experience." />
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="#">Your Name</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open menu"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#school">School</a></li>
+            <li><a href="#internships">Internships</a></li>
+            <li><a href="#volunteer">Volunteer</a></li>
+            <li><a class="nav-cta" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="hero-eyebrow reveal">Student · Builder · Curious</p>
+          <h1 id="hero-title" class="hero-title reveal reveal-delay-1">
+            I make things<br />
+            <span class="hero-title-accent">and learn out loud.</span>
+          </h1>
+          <p class="hero-lede reveal reveal-delay-2">
+            This site is a living snapshot of what I’m building in class, on my own time, and
+            through internships and community work — plus a little context on who I am.
+          </p>
+        </div>
+        <div class="hero-meta reveal reveal-delay-3">
+          <span class="meta-chip">Replace this copy</span>
+          <span class="meta-chip">Edit placeholders below</span>
+        </div>
+      </section>
+
+      <section id="about" class="section section-about" aria-labelledby="about-title">
+        <div class="section-header">
+          <span class="section-label">01</span>
+          <h2 id="about-title" class="section-title">About me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="lead">
+              I’m <strong>Your Name</strong> — add a short line on where you’re from, what you
+              study, and what you care about (e.g. software, design, research, community).
+            </p>
+            <p>
+              Use this paragraph for background: formative experiences, what drew you to your
+              field, values that show up in your work, or how you like to collaborate. Keep it
+              human; recruiters and classmates both read this.
+            </p>
+            <p>
+              Optional: languages you speak, clubs, side interests, or a sentence on what you’re
+              looking for next (internship, research, open source, etc.).
+            </p>
+          </div>
+          <aside class="about-aside">
+            <h3 class="aside-title">At a glance</h3>
+            <ul class="aside-list">
+              <li><span class="aside-k">Focus</span> Your major or theme</li>
+              <li><span class="aside-k">Location</span> City, region</li>
+              <li><span class="aside-k">Currently</span> One line on what you’re up to</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="projects" class="section section-projects" aria-labelledby="projects-title">
+        <div class="section-header">
+          <span class="section-label">02</span>
+          <h2 id="projects-title" class="section-title">Projects</h2>
+          <p class="section-deck">
+            Personal and independent work — swap in real titles, links, and thumbnails.
+          </p>
+        </div>
+        <ul class="project-grid">
+          <li class="project-card">
+            <a class="project-card-link" href="#" target="_blank" rel="noopener noreferrer">
+              <span class="project-card-tag">Web</span>
+              <h3 class="project-card-title">Project title one</h3>
+              <p class="project-card-desc">
+                One or two sentences on the problem, stack, and what you learned.
+              </p>
+              <span class="project-card-cta">View project →</span>
+            </a>
+          </li>
+          <li class="project-card">
+            <a class="project-card-link" href="#" target="_blank" rel="noopener noreferrer">
+              <span class="project-card-tag">Tool</span>
+              <h3 class="project-card-title">Project title two</h3>
+              <p class="project-card-desc">
+                Mention collaborators or “solo” if it was just you.
+              </p>
+              <span class="project-card-cta">View project →</span>
+            </a>
+          </li>
+          <li class="project-card">
+            <a class="project-card-link" href="#" target="_blank" rel="noopener noreferrer">
+              <span class="project-card-tag">Data / ML</span>
+              <h3 class="project-card-title">Project title three</h3>
+              <p class="project-card-desc">
+                Link to demo, repo, or write-up — whatever’s strongest.
+              </p>
+              <span class="project-card-cta">View project →</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="school" class="section section-school" aria-labelledby="school-title">
+        <div class="section-header">
+          <span class="section-label">03</span>
+          <h2 id="school-title" class="section-title">School &amp; in progress</h2>
+          <p class="section-deck">
+            Courses, capstones, and assignments you’re proud enough to show publicly.
+          </p>
+        </div>
+        <ul class="school-list">
+          <li class="school-item">
+            <div class="school-status" data-status="active">In progress</div>
+            <div class="school-body">
+              <h3 class="school-course">CS 4XX — Course name</h3>
+              <p class="school-desc">
+                Short description of the project or team assignment. Due date or term optional.
+              </p>
+            </div>
+          </li>
+          <li class="school-item">
+            <div class="school-status" data-status="active">In progress</div>
+            <div class="school-body">
+              <h3 class="school-course">Design studio — Brief title</h3>
+              <p class="school-desc">
+                What you’re exploring; link to Figma or doc if it’s shareable.
+              </p>
+            </div>
+          </li>
+          <li class="school-item">
+            <div class="school-status" data-status="done">Submitted</div>
+            <div class="school-body">
+              <h3 class="school-course">Past milestone you’re proud of</h3>
+              <p class="school-desc">
+                Archive older work here or move it to Projects if it stands alone.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="internships" class="section section-internships" aria-labelledby="internships-title">
+        <div class="section-header">
+          <span class="section-label">04</span>
+          <h2 id="internships-title" class="section-title">Internships</h2>
+          <p class="section-deck">Roles where you’ve learned how work actually gets done.</p>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-date">Summer 20XX</span>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Role title</h3>
+              <p class="timeline-org">Company or lab name</p>
+              <p class="timeline-desc">
+                Impact in plain language: what you shipped, who it helped, and tools you used.
+                Replace with real bullets if you prefer.
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-date">Spring 20XX</span>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Earlier role</h3>
+              <p class="timeline-org">Organization</p>
+              <p class="timeline-desc">
+                Even a short internship deserves specifics — scope beats buzzwords.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="volunteer" class="section section-volunteer" aria-labelledby="volunteer-title">
+        <div class="section-header">
+          <span class="section-label">05</span>
+          <h2 id="volunteer-title" class="section-title">Volunteer &amp; community</h2>
+          <p class="section-deck">
+            Causes and groups you give time to — tutoring, events, mutual aid, open source, etc.
+          </p>
+        </div>
+        <div class="volunteer-grid">
+          <article class="volunteer-card">
+            <h3 class="volunteer-title">Organization or initiative</h3>
+            <p class="volunteer-role">Your role · approx. hours or tenure</p>
+            <p class="volunteer-desc">
+              What you did and why it mattered to you. Photos or links can live on the org’s site.
+            </p>
+          </article>
+          <article class="volunteer-card">
+            <h3 class="volunteer-title">Second commitment</h3>
+            <p class="volunteer-role">Role · timeframe</p>
+            <p class="volunteer-desc">
+              Add as many cards as you need; keep each one scannable.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-contact" aria-labelledby="contact-title">
+        <div class="contact-panel">
+          <h2 id="contact-title" class="contact-title">Say hello</h2>
+          <p class="contact-text">
+            Replace with your preferred contact: email, LinkedIn, GitHub, or a simple form.
+          </p>
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:you@example.com">you@example.com</a>
+            <a class="contact-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="contact-link" href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-copy">© <span id="year"></span> Your Name. Built for the open web.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
